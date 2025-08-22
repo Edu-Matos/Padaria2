@@ -1,0 +1,587 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdf8f8;
+    color: #2e1a1a;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+#cabecalho-principal {
+    background-color: #4b0e1c;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#cabecalho-principal .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b2183c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#cabecalho-principal nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+#cabecalho-principal nav a {
+    color: #f4eaea;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+#cabecalho-principal nav a:hover {
+    color: #ffd1dc;
+}
+
+/* Barra lateral */
+.barra-lateral {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 45px;
+    background-color: #6e1b2b;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    transition: width 0.4s ease;
+    overflow: hidden;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.barra-lateral:hover {
+    width: 280px;
+}
+
+.perfil-conteudo {
+    padding: 30px 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.3s;
+}
+
+.barra-lateral:hover .perfil-conteudo {
+    opacity: 1;
+}
+
+.h2-aside {
+    color: #fff;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.perfil-conteudo form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.perfil-conteudo input {
+    padding: 10px;
+    border: 1px solid #4b0e1c;
+    border-radius: 5px;
+    background: #fdf8f8;
+}
+
+.perfil-conteudo button {
+    padding: 12px;
+    background: #b2183c;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.perfil-conteudo button:hover {
+    background: #4b0e1c;
+}
+
+/* Botão ícone */
+.botao-perfil {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.botao-perfil .icone {
+    font-size: 2em;
+    color: #fff;
+}
+
+/* Hero Section Grid */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background: linear-gradient(to right, #ffd1dc, #fff);
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    color: #4b0e1c;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+.btn-hero {
+    background: #b2183c;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-hero:hover {
+    background: #8e1230;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Seção diferencial */
+.diferencial {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.diferencial h2 {
+    color: #4b0e1c;
+    border-left: 5px solid #b2183c;
+    padding-left: 12px;
+}
+
+.diferencial img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.diferencial img:hover{
+    transform: scale(1.05);
+}
+
+/* Cards de Produtos (Grid) */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e0c8c8;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.card h4 {
+    color: #6e1b2b;
+    margin-bottom: 8px;
+}
+
+/* Botões */
+.btn-comprar,
+.btn-saiba {
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn-comprar {
+    background: #b2183c;
+    color: #fff;
+    border: none;
+}
+
+.btn-comprar:hover {
+    background: #8e1230;
+    transform: scale(1.05);
+}
+
+.btn-saiba {
+    background: #fff;
+    color: #4b0e1c;
+    border: 2px solid #4b0e1c;
+}
+
+.btn-saiba:hover {
+    background: #f8d7da;
+    transform: scale(1.05);
+}
+
+/* Depoimentos com Flex */
+.depoimentos {
+    background: #fff4f6;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.depoimentos h2 {
+    margin-bottom: 30px;
+    color: #4b0e1c;
+}
+
+.depoimentos-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-depoimento {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Horário */
+.horario-video {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    overflow: hidden;
+}
+
+.horario-video video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+    z-index: 1;
+}
+
+#Horario {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 700px;
+    width: 90%;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+#Horario table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#Horario th {
+    background: #b2183c;
+    color: #fff;
+    padding: 12px;
+}
+
+#Horario td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Contato com Grid + Flex */
+#contato-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 50px 20px;
+    background: #fff4f6;
+    align-items: center;
+    justify-items: center;
+}
+
+#contato-grid .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.form-contato button {
+    background: #b2183c;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.form-contato button:hover {
+    background: #8e1230;
+}
+
+/* Rodapé */
+footer {
+    background: #4b0e1c;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer .nav-contato ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 15px;
+    padding: 0;
+    list-style: none;
+}
+
+footer .nav-contato ul li a {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #b2183c; /* cor principal da padaria */
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+footer .nav-contato ul li a:hover {
+    background-color: #8e1230; /* hover mais escuro */
+    transform: scale(1.05);
+}
+
+
+/* Botões flutuantes */
+.botoes-flutuantes {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+}
+
+.botoes-flutuantes a {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: #ddd;
+    background: #25d366;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.botoes-flutuantes .voltar-topo {
+    background: #b2183c;
+}
+
+.botoes-flutuantes a img {
+    width: 24px;
+    height: 24px;
+}
+
+/* ===== RESPONSIVIDADE PARA DIFERENTES DISPOSITIVOS (INCLUINDO MOVEIS) =====*/
+
+/* Dispositivos móveis (até 768px) */
+@media screen and (max-width: 768px) {
+    /* Header */
+    #cabecalho-principal {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    #cabecalho-principal nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Hero Section */
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+    .hero-text {
+        order: 2;
+    }
+
+    .hero-image {
+        order: 1;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Diferencial */
+    .diferencial {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 15px;
+    }
+
+    /* Cards de produtos */
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Depoimentos */
+    .depoimentos-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Contato Grid */
+    #contato-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+    #contato-grid .info {
+        align-items: center;
+    }
+
+    /* Horário */
+    .horario-video {
+        flex-direction: column;
+        padding: 20px 15px;
+    }
+
+    #Horario {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* Footer */
+    footer .nav-contato ul {
+        flex-direction: column;
+        gap: 10px;
+        padding-left: 0;
+    }
+}
+
+/* Dispositivos médios (769px a 1024px) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #contato-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        padding: 40px 20px;
+    }
+}
+
+/* Dispositivos grandes (maiores que 1024px) */
+@media screen and (min-width: 1025px) {
+    .cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #contato-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        padding: 50px 20px;
+    }
+}

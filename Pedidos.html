@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Especial</title>
+    <link rel="stylesheet" href="assets/css/Pedidos.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Pedidos Especiais</h1>
+        <form action="#" method="post" class="form-pedido">
+
+            <!-- Nome -->
+            <label for="nome">👤 Nome completo *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+            <!-- Email -->
+            <label for="email">📧 E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <!-- Telefone -->
+            <label for="telefone">📞 Telefone *</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" 
+                   pattern="\(\d{2}\) \d{4,5}-\d{4}" required>
+
+            <!-- Tipo de produto -->
+            <label for="produto">🍞 Tipo de produto *</label>
+            <select id="produto" name="produto" required>
+                <option value="">Selecione um produto</option>
+                <option>Bolo</option>
+                <option>Pão especial</option>
+                <option>Torta</option>
+                <option>Doces</option>
+                <option>Outro</option>
+            </select>
+
+            <!-- Quantidade -->
+            <label for="quantidade">📦 Quantidade *</label>
+            <input type="number" id="quantidade" name="quantidade" min="1" placeholder="Informe a quantidade" required>
+
+            <!-- Data de entrega -->
+            <label for="data">📅 Data de entrega *</label>
+            <input type="date" id="data" name="data" required>
+
+            <!-- Detalhes -->
+            <label for="detalhes">✍️ Detalhes do pedido *</label>
+            <textarea id="detalhes" name="detalhes" placeholder="Descreva sabores, recheios, formato, etc." required minlength="10"></textarea>
+
+            <!-- Botão -->
+            <button type="submit">Enviar Pedido</button>
+        </form>
+    </main>
+
+</body>
+</html>

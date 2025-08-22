@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Contato</title>
+    <link rel="stylesheet" href="assets/css/contato.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Fale Conosco</h1>
+        <form action="#" method="post" class="form-contato">
+
+            <!-- Nome -->
+            <label for="nome">👤 Nome completo *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+            <!-- Email -->
+            <label for="email">📧 E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <!-- Telefone -->
+            <label for="telefone">📞 Telefone (opcional)</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" pattern="\(\d{2}\) \d{4,5}-\d{4}">
+
+            <!-- Assunto -->
+            <label for="assunto">📋 Assunto *</label>
+            <select id="assunto" name="assunto" required>
+                <option value="">Selecione um assunto</option>
+                <option>ℹ️ Informações gerais</option>
+                <option>⚠️ Reclamação</option>
+                <option>💡 Sugestão</option>
+                <option>🌟 Elogio</option>
+                <option>🎂 Pedido especial</option>
+                <option>❓ Outros</option>
+            </select>
+
+            <!-- Mensagem -->
+            <label for="mensagem">✍️ Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required minlength="10"></textarea>
+
+            <!-- Botão -->
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="assets/css/Feedback.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Deixe seu Feedback</h1>
+        <form action="#" method="post" class="form-feedback">
+
+            <!-- Nome -->
+            <label for="nome">👤 Nome *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <!-- E-mail -->
+            <label for="email">📧 E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+            <!-- Nota -->
+            <label for="nota">⭐ Avaliação *</label>
+            <select id="nota" name="nota" required>
+                <option value="">Selecione uma nota</option>
+                <option>5 - Excelente</option>
+                <option>4 - Muito bom</option>
+                <option>3 - Bom</option>
+                <option>2 - Regular</option>
+                <option>1 - Ruim</option>
+            </select>
+
+            <!-- Comentário -->
+            <label for="comentario">💬 Comentário *</label>
+            <textarea id="comentario" name="comentario" placeholder="Escreva seu comentário" required minlength="10"></textarea>
+
+            <!-- Botão -->
+            <button type="submit">Enviar Feedback</button>
+        </form>
+    </main>
+
+</body>
+</html>
